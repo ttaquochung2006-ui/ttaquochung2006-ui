@@ -36,13 +36,11 @@ I am an undergraduate student in **Investment Economics** at the **University of
 
 ---
 
-### 📈 Contribution Equity Curve & Analytics
+### 🏛️ Featured Quantitative Systems & Projects
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ttaquochung2006-ui&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="100%" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ttaquochung2006-ui&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ttaquochung2006-ui&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&hide_border=true" />
-</div>
+| System / Repository | Core Architecture & Quantitative Methodology | Stack |
+| :--- | :--- | :--- |
+| **`trades_algo`** *(Private Core)* | Multi-agent quantitative research engine automating hypothesis generation, feature engineering, and statistical validation (MC, DSR, PBO). | `Python` `NumPy` `Pandas` `AsyncIO` |
+| **`ICT-Master & Execution EAs`** | Algorithmic market structure detection and automated order execution engines with strict drawdown protection and session filtering. | `MQL5` `Pine Script v6` |
+| **`Econometric Alpha Research`** | Empirical time-series modeling focusing on volatility clustering (GARCH), cointegration pairs, and regime-switching strategies. | `Python` `R` `Statsmodels` `Stata` |
+| **[`uninest-canvas`](https://github.com/ttaquochung2006-ui/uninest-canvas)** | Interactive UI prototype and full-stack web architecture built for the UNINEST student housing platform at UEH. | `HTML` `CSS` `JavaScript` |
