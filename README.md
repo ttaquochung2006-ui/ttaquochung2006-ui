@@ -17,12 +17,12 @@
 ---
 
 ### 📐 Research & Engineering Focus
-I am an undergraduate student in **Investment Economics** at the **University of Economics Ho Chi Minh City (UEH)**, specializing in **Quantitative Finance**, **Algorithmic Trading Systems**, and **Applied Econometrics**. My work bridges statistical modeling with systematic execution to build robust, low-overfitting alpha strategies.
+I am an undergraduate student majoring in **Investment Economics** at the **University of Economics Ho Chi Minh City (UEH)**. Alongside my degree, I independently study and research **Quantitative Finance**, **Algorithmic Trading**, and **Applied Econometrics**, focusing on discovering systematic trading methods with a verifiable statistical edge.
 
-* 🔬 **Quantitative Research:** Time-series econometrics (GARCH, VAR, Johansen Cointegration), statistical arbitrage, and market microstructure.
-* ⚙️ **Algorithmic Systems:** End-to-end pipeline design — from data ingestion and signal generation to automated execution on MetaTrader 5 and TradingView.
-* 🛡️ **Statistical Validation:** Strict out-of-sample testing using **Monte Carlo Simulations**, **Walk-Forward Optimization**, **Permutation Tests**, **Deflated Sharpe Ratio (DSR)**, and **Probability of Backtest Overfitting (PBO)**.
-* 🏗️ **Current Ecosystem:** Founder & core developer of **TradeS Tech** — building multi-agent quantitative research workflows (`trades_algo`), custom indicators, and automated EAs.
+* 🔬 **Quantitative Research:** Exploring time-series econometrics (GARCH, VAR, Johansen Cointegration), statistical relationships, and market behavior.
+* ⚙️ **Algorithmic Development:** Building and refining automated research pipelines, backtesting frameworks, and systematic execution tools on MetaTrader 5 and TradingView.
+* 🛡️ **Statistical Validation:** Applying out-of-sample testing, **Monte Carlo Simulations**, **Walk-Forward Optimization**, **Permutation Tests**, **Deflated Sharpe Ratio (DSR)**, and **Probability of Backtest Overfitting (PBO)** to filter out noise.
+* 🏗️ **Ongoing Ecosystem:** Developing **TradeS Tech** — a personal quantitative research and algorithmic trading environment (`trades_algo`) currently in active development.
 
 ---
 
@@ -36,11 +36,10 @@ I am an undergraduate student in **Investment Economics** at the **University of
 
 ---
 
-### 🏛️ Featured Quantitative Systems & Projects
+### 🏛️ Selected Research & Projects
 
-| System / Repository | Core Architecture & Quantitative Methodology | Stack |
+| Project / Repository | Focus & Methodology | Stack |
 | :--- | :--- | :--- |
-| **`trades_algo`** *(Private Core)* | Multi-agent quantitative research engine automating hypothesis generation, feature engineering, and statistical validation (MC, DSR, PBO). | `Python` `NumPy` `Pandas` `AsyncIO` |
-| **`ICT-Master & Execution EAs`** | Algorithmic market structure detection and automated order execution engines with strict drawdown protection and session filtering. | `MQL5` `Pine Script v6` |
-| **`Econometric Alpha Research`** | Empirical time-series modeling focusing on volatility clustering (GARCH), cointegration pairs, and regime-switching strategies. | `Python` `R` `Statsmodels` `Stata` |
-| **[`uninest-canvas`](https://github.com/ttaquochung2006-ui/uninest-canvas)** | Interactive UI prototype and full-stack web architecture built for the UNINEST student housing platform at UEH. | `HTML` `CSS` `JavaScript` |
+| **`trades_algo`** *(Private)* | Personal quantitative research workspace focused on hypothesis testing, strategy development, and statistical validation (MC, DSR, PBO). | `Python` `NumPy` `Pandas` |
+| **`Systematic Execution EAs`** *(Private)* | Automated trading systems and risk-management tools designed to execute edge-based strategies with strict drawdown control. | `MQL5` `Pine Script v6` |
+| **`Econometric Research`** | Ongoing empirical studies on volatility modeling (GARCH), cointegration, and systematic market regimes. | `Python` `R` `Statsmodels` `Stata` |
